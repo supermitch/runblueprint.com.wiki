@@ -1,4 +1,4 @@
-## User generates their first plan
+## User generates their first sample plan
 
 1. Fill out the form
 2. Click `Generate Plan`
