@@ -15,11 +15,12 @@
 * Current longest distance PR
 * Current 10k PR
 * Past year mileage
-* Past 3 month mileage
+* Past 3 months total mileage
 
 ## Schedule
 
-* Start Date
+* Training start date
+* Plan week start date
 * Days off (days of the week)
 * Double days (days of the week)
 * Cross-training days (days of the week)
