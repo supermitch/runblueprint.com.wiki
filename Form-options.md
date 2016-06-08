@@ -19,6 +19,7 @@
 
 ## Schedule
 
+* Start Date
 * Days off (days of the week)
 * Double days (days of the week)
 * Cross-training days (days of the week)
