@@ -5,10 +5,10 @@ Take race date and subtract start date to determine number of weeks
 * Weeks will start on whichever day the user chooses in "Week Start" option
 * Round weeks up to encompass plan start day
 
-### MVP:
+#### MVP
 * Start weeks on Saturday
 
-### Todo:
+#### Todo
 * Min number of weeks
 * Potentially a max number of weeks
 
